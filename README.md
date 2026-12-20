@@ -1,56 +1,52 @@
-# Как принимать решения, когда масштаб аварии ещё неизвестен?
+# Decision-making under uncertainty during the 2020 Norilsk diesel spill
 
-**Авария на ТЭЦ-3 в Норильске, 29 мая 2020 года** · Елисей Лебедев · РЭУ им. Г. В. Плеханова
+**Elisei Lebedev** · Plekhanov Russian University of Economics
 
-[Читать статью · PDF, 6 страниц](./article.pdf) · [Скачать презентацию · PPTX, 7 слайдов](./presentation.pptx?raw=true)
+[Read the paper in English (PDF, 6 pages)](./article.pdf) · [Download the slides in Russian (PPTX, 7 slides)](./presentation.pptx?raw=true)
 
-Сотрудники ТЭЦ подтвердили утечку дизельного топлива через две минуты после первого сообщения. Меньше чем за час информация прошла по диспетчерской сети энергетиков. Почему же решение о привлечении дополнительных сил заняло гораздо больше времени?
+On 29 May 2020, staff at Thermal Power Plant No. 3 in Norilsk confirmed a diesel leak two minutes after the first report. Within an hour, the news had reached energy dispatchers in Moscow. **Why did it take so much longer to call in additional emergency crews?**
 
-В статье я разбираю, как предприятие и город оценивали одну и ту же аварию, когда объём разлива и границы загрязнения ещё оставались неизвестными.
+This case study examines how the plant operator, a Nornickel subsidiary, and city officials responded while the volume of the spill and the extent of the contamination were still unknown.
 
-## Где возникла задержка
+## Where the delay occurred
 
-| Когда | Что было известно и какие решения приняли |
+| Date and local time | What officials knew and how they responded |
 | --- | --- |
-| 29 мая, 12:55–12:57 | Диспетчер сообщил об утечке. Станция подтвердила её, но масштаб разлива оставался неизвестным. |
-| 29 мая, 13:08–13:49 | Информацию получили диспетчерские службы энергетики. Из первых сообщений региональным властям было трудно оценить масштаб аварии. |
-| 31 мая | В МЧС поступили четыре донесения. Региональная комиссия по чрезвычайным ситуациям провела заседание. |
-| 3 июня | Был объявлен режим ЧС федерального характера. |
+| 29 May, 12:55–12:57 | A dispatcher reported the leak. Plant staff confirmed it but could not yet establish its scale. |
+| 29 May, 13:08–13:49 | The report reached energy dispatchers and the Ministry of Energy. Regional authorities could not gauge the size of the spill from the first reports. |
+| 31 May | Russia’s Ministry of Emergency Situations received four reports. The regional emergency commission convened. |
+| 3 June | The federal government declared a state of emergency. |
 
-Время местное. Расширенная хронология с указанием участников и доступной им информации приведена в таблице 1 статьи.
+Table 1 in the paper gives a fuller chronology, including who made each decision and what information was available at the time.
 
-**Основной вывод.** Чтобы запустить отраслевое оповещение, энергетикам хватило подтверждения утечки. Городским и региональным службам предстояло решить, нужны ли дополнительные силы. Ожидание более точной оценки разлива задержало это решение.
+**The key delay came when responsibility for the response extended beyond the plant.** Confirmation of a leak was enough to trigger the energy sector’s reporting procedure. City and regional officials faced a different question. Did the spill warrant bringing in additional resources? Waiting for a clearer estimate of its size delayed that decision.
 
-## Как оценить цену ожидания
+## The cost of waiting
 
-В статье я сравниваю ожидаемый дополнительный ущерб от задержки с ожидаемыми затратами на ложную тревогу. В рамках модели раннее привлечение сил оправдано, если
+The paper compares the expected additional damage from a delayed response with the expected cost of a false alarm. In this model, calling in extra crews early is justified when
 
 $$
 p \cdot L > (1-p) \cdot C
 $$
 
-Здесь **p** — оценка вероятности крупного разлива в момент первого сообщения, **L** — дополнительный ущерб из-за промедления при крупном разливе, **C** — затраты на лишнюю мобилизацию при небольшом разливе.
+- **p** is the estimated probability of a major spill at the time of the first report.
+- **L** is the additional damage caused by waiting if the spill is large.
+- **C** is the cost of mobilizing extra crews unnecessarily if the spill is small.
 
-Чем быстрее растёт ущерб от задержки, тем ниже порог вероятности, при котором стоит действовать. Отсюда предложение для совместного протокола предприятия и города — заранее определить, кто и в какой срок уведомляет экстренные службы, если крупный разлив всё ещё нельзя исключить.
+As fuel spreads downstream, the damage from waiting can grow. Even a low probability of a major spill may then justify an early response.
 
-## Метод и ограничения
+The paper proposes that the company and the city agree in advance on **who must alert emergency services and by what deadline** if they still cannot rule out a major spill.
 
-Я восстановил хронологию по сообщениям компании, публикациям СМИ, материалам Ростехнадзора и судебным решениям. Для анализа использовал концепции ограниченной рациональности Герберта Саймона, распознавательного принятия решений Гэри Клейна и осмысления ситуации Карла Вейка.
+## Method and limitations
 
-Исследование опирается на открытые источники. Внутренние обсуждения участников недоступны, поэтому объяснение мотивов остаётся интерпретацией. Модель показывает, от чего зависит решение, и не даёт денежной оценки ущерба, которого можно было избежать.
+I reconstructed the timeline from company statements, news coverage, findings from Russia’s industrial safety regulator (Rostekhnadzor), and court decisions. I analyzed the decisions through three theoretical frameworks — Herbert Simon’s bounded rationality, Gary Klein’s recognition-primed decision model, and Karl Weick’s sensemaking.
 
-## Об авторе и работе
+The study relies on public records. Internal deliberations were unavailable, so explanations of officials’ motives remain interpretations. The model identifies when an early response may be justified. It does not estimate how much damage an earlier response would have prevented in Norilsk.
 
-**Елисей Данилович Лебедев** · Высшая школа менеджмента, РЭУ им. Г. В. Плеханова  
-**Научный руководитель** — М. И. Максимов, к. т. н., доцент  
-**Конференция** — VI Международная научно-практическая конференция «Институциональное обеспечение сбалансированного развития региона», 2026 г.
+## About the paper
 
-Полное название статьи — *Оперативные управленческие решения градообразующего предприятия в условиях чрезвычайной ситуации и неполной информации (на примере ПАО «ГМК „Норильский никель“»)*.
+*Operational management decisions of a city-forming enterprise under emergency conditions and incomplete information: the case of Nornickel*
 
-## English summary
-
-**Operational management decisions of a city-forming enterprise under emergency conditions and incomplete information: the case of Nornickel**
-
-This case study reconstructs the first days of the 2020 Norilsk diesel spill. It examines why rapid reporting within the energy sector did not lead to an equally rapid municipal response. The paper proposes a joint decision protocol for the company and the city when the scale of an accident remains uncertain.
-
-[Full paper in English](./article.pdf) · [Presentation in Russian](./presentation.pptx?raw=true)
+- **Author** — Elisei Danilovich Lebedev, Higher School of Management, Plekhanov Russian University of Economics
+- **Academic supervisor** — M. I. Maksimov, Candidate of Technical Sciences, Associate Professor
+- **Conference** — 6th International Scientific and Practical Conference “Institutional Support for Balanced Regional Development” (2026)
